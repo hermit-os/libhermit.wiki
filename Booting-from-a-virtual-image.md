@@ -1,0 +1,1 @@
+Beside the registration of our HermitCore loader to your Linux system, it is also possible to build an image and to boot within a virtual machine from this file.
