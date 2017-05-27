@@ -33,3 +33,5 @@ grub-mkrescue -o stream.iso isodir
 ```
 
 You could upload the ISO image to OpenStack and create an instance from this file. If you start this instance, you will see the results of the stream benchmarks in the log files.
+
+![OpenStack Demo](http://www.hermitcore.org/img/openstack.png)
