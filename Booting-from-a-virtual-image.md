@@ -18,7 +18,7 @@ sudo qemu-nbd -c /dev/nbd0 pi.qcow2
 You should now be able to partition your disk at will. In this example I’ll use an initial swap partition of 512MB plus the root partition. 
 
 ```bash
-sudo sfdisk /dev/nbd0 -D -uM << EOF
+sudo sfdisk /dev/nbd0 << EOF
 ,512M
 ;
 EOF
