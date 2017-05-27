@@ -15,7 +15,7 @@ sudo modprobe nbd max_part=16
 sudo qemu-nbd -c /dev/nbd0 pi.qcow2
 ```
 
-You should now be able to partition your disk at will. In this example I’ll use an initial swap partition of 512MB plus the root partition. 
+You should now be able to partition your disk at will. In this example I’ll create root partition with a size of 512M. 
 
 ```bash
 sudo sfdisk /dev/nbd0 << EOF
