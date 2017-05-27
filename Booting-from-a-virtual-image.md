@@ -20,6 +20,5 @@ You should now be able to partition your disk at will. In this example I’ll us
 ```bash
 sudo sfdisk /dev/nbd0 << EOF
 ,512M
-;
 EOF
 ```
