@@ -14,5 +14,6 @@ Next lets load the nbd kernel module (you read it right, the Network Block Devic
 You should now be able to partition your disk at will. In this example I’ll use an initial swap partition of 512MB plus the root partition. 
 
 > sudo sfdisk /dev/nbd0 -D -uM << EOF
+> , 512
 > ;
 > EOF
