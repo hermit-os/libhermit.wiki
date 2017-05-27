@@ -30,14 +30,9 @@ sudo mkfs.ext3 /dev/nbd0p1
 sudo mount /dev/nbd0p1 /mnt/
 ```
 
-Now, we are able to copy the HermiCore application to the disk.
-
-```bash
-sudo cp /opt/hermit/x86_64-hermit/extra/tests/pi /mnt/
-```
-
-Afterwards, we have to install grub to the virtual image.
+Next, we have to install grub and to copy the HermiCore application to the virtual image.
 
 ```bash
 sudo grub-install /dev/nbd0 --root-directory=/mnt
+sudo cp /opt/hermit/x86_64-hermit/extra/tests/pi /mnt/boot
 ```
