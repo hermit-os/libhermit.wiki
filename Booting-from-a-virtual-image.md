@@ -24,7 +24,14 @@ EOF
 ```
 
 Next we need to format the newly created partitions and mount them.
+
 ```bash
 sudo mkfs.ext3 /dev/nbd0p1
 sudo mount /dev/nbd0p1 /mnt/
+```
+
+Now, we are able to copy the HermiCore application to the disk:
+
+```bash
+sudo /opt/hermit/x86_64-hermit/extra/tests/pi /mnt/
 ```
