@@ -10,7 +10,7 @@ cp /opt/hermit/bin/ldhermit.elf isodir/boot/
 ```
 
 Afterwards, the configuration file `isodir/boot/grub.cfg` has been created for the bootloader GRUB.
-For this example, the configuration looks as follows:
+In this case, the configuration file looks as follows:
 
 ```bash
 default=0
