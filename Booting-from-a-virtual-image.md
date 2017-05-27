@@ -33,5 +33,5 @@ sudo mount /dev/nbd0p1 /mnt/
 Now, we are able to copy the HermiCore application to the disk:
 
 ```bash
-sudo /opt/hermit/x86_64-hermit/extra/tests/pi /mnt/
+sudo cp /opt/hermit/x86_64-hermit/extra/tests/pi /mnt/
 ```
