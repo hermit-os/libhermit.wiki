@@ -22,3 +22,9 @@ sudo sfdisk /dev/nbd0 << EOF
 ,512M
 EOF
 ```
+
+Next we need to format the newly created partitions and mount them.
+```bash
+sudo mkfs.ext3 /dev/nbd0p1
+sudo mount /dev/nbd0p1 /mnt/
+```
