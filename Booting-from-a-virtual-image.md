@@ -5,3 +5,14 @@ At first, we create an image file in which we will install the HermitCore test a
 > qemu-img create -f qcow2 pi.qcow2 512M
 
 Depending on your distribution naming scheme, the tool `qemu-img` could be renamed to `kvm-img`.
+
+Next lets load the nbd kernel module (you read it right, the Network Block Device), and associate the previous image to one of the nbd devices.
+
+> sudo modprobe nbd max_part=16
+> sudo qemu-nbd -c /dev/nbd0 pi.qcow2
+
+You should now be able to partition your disk at will. In this example I’ll use an initial swap partition of 512MB plus the root partition. 
+
+> sudo sfdisk /dev/nbd0 -D -uM << EOF
+> ;
+> EOF
