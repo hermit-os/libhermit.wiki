@@ -81,6 +81,8 @@ menuentry "stream" {
 }
 ```
 
+Sometimes it is useful to define the IO port for the UART device as kernel parameter because is currently not able to detect all existing UART devices. In this example, we define 0x3f8 as IO port.
+
 Don't forget to unmount the devices:
 
 ```bash
