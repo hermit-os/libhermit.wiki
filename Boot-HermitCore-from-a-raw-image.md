@@ -1,6 +1,6 @@
 Sometime is it useful to boot HermitCore from a raw image. For instance, [Google Compute Platform](https://cloud.google.com/compute/docs/images/import-existing-image) depends on this image format.
 
-In this tutorial, an image will be created for the application _stream_. At first, we create with `qemu-img` an image in raw format. A size of 1 Gb is the smallest possible size for the Google Compute Platform and *large* enough for the stream benchmark.
+In this tutorial, an image will be created for the application _stream_. At first, we create with `qemu-img` a file in raw format. A size of 1 Gb is the smallest possible size for the Google Compute Platform and *large* enough for the stream benchmark.
 
 ```bash
 $ qemu-img create -f raw disk.raw 1G
