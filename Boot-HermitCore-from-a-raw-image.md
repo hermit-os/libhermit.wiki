@@ -31,3 +31,5 @@ Device        Boot Start    End Sectors Size Id Type
 The partition table has been altered.
 Syncing disks
 ```
+
+Afterwards, we have to setup two loop devices. One will be used for writing GRUB and its additional codes to MBR, and the second will be used for mounting filesystem of your operating system.
