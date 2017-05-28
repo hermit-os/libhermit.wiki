@@ -47,10 +47,10 @@ $ sudo losetup --find --show -o 1048576 disk.raw
 $ sudo mke2fs /dev/loop2
 mke2fs 1.42.13 (17-May-2015)
 Discarding device blocks: done                            
-Creating filesystem with 50176 1k blocks and 12544 inodes
-Filesystem UUID: 86d1e2f7-35a9-42b9-89e3-8386e63fd0f4
+Creating filesystem with 261888 4k blocks and 65536 inodes
+Filesystem UUID: ff887b49-ef47-469a-b7b0-38f3cde540fc
 Superblock backups stored on blocks: 
-	8193, 24577, 40961
+	32768, 98304, 163840, 229376
 
 Allocating group tables: done                            
 Writing inode tables: done                            
