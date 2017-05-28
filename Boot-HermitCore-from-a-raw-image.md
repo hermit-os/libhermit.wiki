@@ -63,3 +63,6 @@ Afterwards, we are able to mount the partition and to install grub.
 $ sudo mount /dev/loop2 /mnt
 $ sudo grub-install --root-directory=/mnt --no-floppy --modules="normal part_msdos ext2 multiboot biosdisk" /dev/loop1
 ```
+
+**Note:** `loop1`is the MBR, while `loop2`is our partition.
+
