@@ -45,13 +45,12 @@ $ sudo mkfs.ext2 /dev/nbd0p1
 mke2fs 1.42.13 (17-May-2015)
 Discarding device blocks: failed - Input/output error
 Creating filesystem with 261888 4k blocks and 65536 inodes
-Filesystem UUID: d23f221b-9703-42e7-826e-970b0bb9c6d6
+Filesystem UUID: a49660c4-924e-4b4b-b867-8d081bd23484
 Superblock backups stored on blocks: 
 	32768, 98304, 163840, 229376
 
 Allocating group tables: done                            
 Writing inode tables: done                            
-Creating journal (4096 blocks): done
 Writing superblocks and filesystem accounting information: done
 ```
 
