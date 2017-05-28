@@ -55,7 +55,7 @@ Superblock backups stored on blocks:
 Allocating group tables: done                            
 Writing inode tables: done                            
 Writing superblocks and filesystem accounting information: done
-``
+```
 
 Afterwards, we are able to mount the partition and to install grub.
 
