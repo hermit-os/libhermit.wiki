@@ -80,3 +80,10 @@ menuentry "stream" {
 	boot
 }
 ```
+
+Don't forget to unmount the devices:
+
+```bash
+$ sudo umount /mnt
+$ sudo losetup -d /dev/loop1 /dev/loop2
+```
