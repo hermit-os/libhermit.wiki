@@ -57,12 +57,16 @@ Writing inode tables: done
 Writing superblocks and filesystem accounting information: done
 ```
 
-Afterwards, we are able to mount the partition and to install grub.
+Afterwards, we are able to mount the partition, to install grub and our application.
 
 ```bash
 $ sudo mount /dev/loop2 /mnt
 $ sudo grub-install --root-directory=/mnt --no-floppy --modules="normal part_msdos ext2 multiboot biosdisk" /dev/loop1
+sudo cp /opt/hermit/x86_64-hermit/extra/benchmarks/stream /mnt/boot/
 ```
 
 **Note:** `loop1`is the MBR, while `loop2`is our partition.
 
+```bash
+$ sudo cp /opt/hermit/x86_64-hermit/extra/benchmarks/stream /mnt/boot/
+```
