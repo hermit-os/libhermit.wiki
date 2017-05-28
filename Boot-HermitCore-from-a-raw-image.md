@@ -33,3 +33,12 @@ Syncing disks
 ```
 
 Afterwards, we have to setup two loop devices. One will be used for writing GRUB and its additional codes to MBR, and the second will be used for mounting filesystem of your operating system.
+
+```bash
+$ sudo losetup --find --show stream.raw
+/dev/loop1
+$ sudo losetup --find --show -o 1048576 stream.raw
+/dev/loop2
+```
+
+The option `-o` defines the offset from start of the file. The offset 1048576 is actually 1024^2 = 1MB and that's the start of our partition.
