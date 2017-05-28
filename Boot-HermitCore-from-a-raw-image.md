@@ -89,3 +89,5 @@ Don't forget to unmount the devices:
 $ sudo umount /mnt
 $ sudo losetup -d /dev/loop1 /dev/loop2
 ```
+
+Now, you are able to upload the raw image to Google Compute Platform and to create an instance from this file.
