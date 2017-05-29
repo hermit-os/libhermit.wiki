@@ -85,4 +85,4 @@ $ sudo umount /mnt
 $ sudo qemu-nbd -d /dev/nbd0 
 ```
 
-Now, you are able to upload the raw image to Google Compute Platform and to create an instance from this file.
+Now, you have to pack the image with `tar -cSzf disk.tar.gz disk.raw`, to upload the tar file to Google Compute Platform and finally to create an instance from this file.
