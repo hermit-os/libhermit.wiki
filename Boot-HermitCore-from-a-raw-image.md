@@ -91,4 +91,8 @@ Now, you have to pack the image with `tar -cSzf disk.tar.gz disk.raw` to a tar f
 gsutil mb gs://[BUCKET_NAME]/
 ```
 
-Please, replace `[BUCKET_NAME]` with an appropriate name. Upload the tar file to this cloud storage.
+Please, replace `[BUCKET_NAME]` with an appropriate name. Upload the tar file to the cloud storage.
+
+```bash
+gsutil cp disk.tar.gz gs://[BUCKET_NAME]/
+```
