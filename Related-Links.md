@@ -1,1 +1,1 @@
-* [Virtio PCI specification](http://ozlabs.org/~rusty/virtio-spec/virtio-paper.pdf)
+* [Virtio PCI specification](http://ozlabs.org/~rusty/virtio-spec/virtio-0.9.5.pdf)
